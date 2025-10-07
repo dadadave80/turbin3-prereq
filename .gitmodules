@@ -1,0 +1,7 @@
+[submodule "airdrop"]
+	path = airdrop
+	url = https://github.com/dadadave80/airdrop.git
+
+[submodule "airdrop2"]
+	path = airdrop2
+	url = https://github.com/dadadave80/airdrop2.git
